@@ -1497,4 +1497,8 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/DeependraKeshri/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/DeependraKeshri/Leetcode-Solutions/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
